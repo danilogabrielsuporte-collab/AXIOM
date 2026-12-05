@@ -53,7 +53,7 @@ A dificuldade adaptativa utiliza regras programadas, não modelos de machine lea
 
 Projeto funcional, em desenvolvimento contínuo, com novas funcionalidades planejadas para futuras versões.
 
-Este repositório apresenta a documentação do aplicativo. O código-fonte não está disponibilizado publicamente.
+Este repositório apresenta a documentação do aplicativo. Todos os direitos reservados. Veja o arquivo LICENSE.
 
 ## Desenvolvedor
 
